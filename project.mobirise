@@ -1,7 +1,7 @@
 {
   "settings": {
-    "name": "PoolsofthedeepVR",
-    "currentPage": "game.html",
+    "name": "Halls of the Deep",
+    "currentPage": "halls.html",
     "theme": {
       "name": "mobirise4",
       "title": "Mobirise 4",
@@ -53,7 +53,7 @@
     "favicon": "@PROJECT_PATH@/assets/images/shortcuticon-128x128.png",
     "noImageResize": "",
     "sitemapSwitcher": "on",
-    "uniqCompNum": 1510,
+    "uniqCompNum": 1515,
     "versionPublish": "5.0.11",
     "screenshot": "screenshot.png",
     "imageResize": true,
@@ -731,11 +731,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDwyCpU",
+          "_anchor": "header16-14k",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "header16-14k"
+          "_params": {}
         },
         {
           "alias": false,
@@ -756,11 +756,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDxIG2Y",
+          "_anchor": "content1-14m",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14m"
+          "_params": {}
         },
         {
           "alias": false,
@@ -781,11 +781,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDxZrSt",
+          "_anchor": "content1-14n",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14n"
+          "_params": {}
         },
         {
           "alias": false,
@@ -806,11 +806,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDyhqUo",
+          "_anchor": "content1-14o",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14o"
+          "_params": {}
         },
         {
           "alias": false,
@@ -831,11 +831,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDyxE9r",
+          "_anchor": "content1-14p",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14p"
+          "_params": {}
         },
         {
           "alias": false,
@@ -856,11 +856,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDyMeBL",
+          "_anchor": "content1-14q",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14q"
+          "_params": {}
         },
         {
           "alias": false,
@@ -881,11 +881,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDz5i1q",
+          "_anchor": "content1-14r",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14r"
+          "_params": {}
         },
         {
           "alias": false,
@@ -906,11 +906,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDzjTet",
+          "_anchor": "content1-14s",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14s"
+          "_params": {}
         },
         {
           "alias": false,
@@ -931,11 +931,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDzBgYY",
+          "_anchor": "content1-14t",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14t"
+          "_params": {}
         },
         {
           "alias": false,
@@ -956,11 +956,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDzQWZm",
+          "_anchor": "content1-14u",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14u"
+          "_params": {}
         },
         {
           "alias": false,
@@ -981,11 +981,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDA7uys",
+          "_anchor": "content1-14v",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14v"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1006,11 +1006,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDAlqAO",
+          "_anchor": "content1-14w",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14w"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1031,11 +1031,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDABG3i",
+          "_anchor": "content1-14x",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14x"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1056,11 +1056,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDAP2dZ",
+          "_anchor": "content1-14y",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14y"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1081,11 +1081,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDB4heC",
+          "_anchor": "content1-14z",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-14z"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1106,11 +1106,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzDBh1sQ",
+          "_anchor": "content1-150",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-150"
+          "_params": {}
         }
       ]
     },
@@ -1150,11 +1150,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHj3und",
+          "_anchor": "header16-151",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "header16-151"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1175,11 +1175,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHjLVT3",
+          "_anchor": "content1-153",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-153"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1200,11 +1200,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHk2Dlj",
+          "_anchor": "content1-154",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-154"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1225,11 +1225,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHkiRAd",
+          "_anchor": "content1-155",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-155"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1250,11 +1250,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHkz8nu",
+          "_anchor": "content1-156",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-156"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1275,11 +1275,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHkPZxB",
+          "_anchor": "content1-157",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-157"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1300,11 +1300,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHl9MMW",
+          "_anchor": "content1-158",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-158"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1325,11 +1325,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHlqC2K",
+          "_anchor": "content1-159",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-159"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1350,11 +1350,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHlFMCX",
+          "_anchor": "content1-15a",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15a"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1375,11 +1375,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHlUQzM",
+          "_anchor": "content1-15b",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15b"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1400,11 +1400,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHm7EiE",
+          "_anchor": "content1-15c",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15c"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1425,11 +1425,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHmodRZ",
+          "_anchor": "content1-15d",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15d"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1450,11 +1450,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHmDUR2",
+          "_anchor": "content1-15e",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15e"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1475,11 +1475,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHmSagf",
+          "_anchor": "content1-15f",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15f"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1500,11 +1500,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHn7GxE",
+          "_anchor": "content1-15g",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15g"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1525,19 +1525,20 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqzHnncBB",
+          "_anchor": "content1-15h",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15h"
+          "_params": {}
         }
       ]
     },
-    "game.html": {
+    "halls.html": {
       "settings": {
-        "meta_descr": "",
-        "title": "Halls of the Deep - game description",
-        "order": 4
+        "meta_descr": "Explore eerie pools and surreal liminal spaces as you search for hidden pieces and coins, using your bow and arrow to silently eliminate the enemies that drift through the depths of these forgotten halls.",
+        "title": "Halls of the Deep",
+        "order": 4,
+        "meta_image": "@PROJECT_PATH@/assets/images/maincapsule-1232x706.jpg"
       },
       "components": [
         {
@@ -1565,15 +1566,83 @@
             }
           },
           "_name": "header16",
-          "_customHTML": "<section class=\"header1\" group=\"Headers\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{'mbr-fullscreen': fullScreen,\n                    'mbr-parallax-background': bg.parallax}\">\n\n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"9\" step=\"1\" value=\"6\" condition=\"fullScreen == false\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"9\" step=\"1\" value=\"0\" condition=\"fullScreen == false\">\n\n        <input type=\"checkbox\" title=\"Show Title\" name=\"showTitle\">\n        <input type=\"checkbox\" title=\"Show Subtitle\" name=\"showSubTitle\">\n        <input type=\"checkbox\" title=\"Show Text\" name=\"showText\" checked>\n        <input type=\"checkbox\" title=\"Show Buttons\" name=\"showButtons\">\n\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Background Image\" value=\"@PROJECT_PATH@/assets/images/background4.jpg\" parallax>\n            <input type=\"color\" title=\"Background Color\" value=\"#1b1e23\" selected>\n            <input type=\"video\" title=\"Background Video\" value=\"https://www.youtube.com/watch?v=36YgDDJ7XSc\">\n        </fieldset>\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#232323\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.6\" condition=\"overlay && bg.type !== 'color'\">\n    <!-- End block parameters -->\n    </mbr-parameters>\n\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\">\n    </div>\n\n    <div class=\"container\">\n        <div class=\"row justify-content-md-center\">\n            <div class=\"col-md-10 align-center\">\n                <h1 class=\"mbr-section-title mbr-bold pb-3 mbr-fonts-style\" mbr-theme-style=\"display-2\" mbr-if=\"showTitle\">Halls of the Deep</h1>\n                <h3 class=\"mbr-section-subtitle mbr-light pb-3 mbr-fonts-style\" mbr-theme-style=\"display-2\" mbr-if=\"showSubTitle\">\n                    Beautiful mobile websites\n                </h3>\n                <p class=\"mbr-text pb-3 mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\"><br><b><i>Halls of the Deep</i></b><br>\n<br>Halls of the Deep is an atmospheric exploration experience where you descend into surreal forgotten ruins, mysterious caverns, and the dark pressure of the deep. Collect puzzle pieces and destroy the enemies.<br></p>\n                <div mbr-buttons mbr-theme-style=\"display-4\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\"><a class=\"btn btn-md btn-black-outline\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">LEARN MORE</a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n</section>",
+          "_customHTML": "<section class=\"header1\" group=\"Headers\" data-bg-video=\"{{bg.type == 'video' && bg.value.url}}\" mbr-class=\"{'mbr-fullscreen': fullScreen,\n                    'mbr-parallax-background': bg.parallax}\">\n\n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"checkbox\" title=\"Full Screen\" name=\"fullScreen\">\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"9\" step=\"1\" value=\"3\" condition=\"fullScreen == false\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"9\" step=\"1\" value=\"0\" condition=\"fullScreen == false\">\n\n        <input type=\"checkbox\" title=\"Show Title\" name=\"showTitle\" checked>\n        <input type=\"checkbox\" title=\"Show Subtitle\" name=\"showSubTitle\">\n        <input type=\"checkbox\" title=\"Show Text\" name=\"showText\" checked>\n        <input type=\"checkbox\" title=\"Show Buttons\" name=\"showButtons\">\n\n        <fieldset type=\"background\" name=\"bg\" parallax>\n            <input type=\"image\" title=\"Background Image\" value=\"@PROJECT_PATH@/assets/images/background4.jpg\" parallax>\n            <input type=\"color\" title=\"Background Color\" value=\"#1b1e23\" selected>\n            <input type=\"video\" title=\"Background Video\" value=\"https://www.youtube.com/watch?v=36YgDDJ7XSc\">\n        </fieldset>\n        <input type=\"checkbox\" title=\"Overlay\" name=\"overlay\" condition=\"bg.type !== 'color'\" checked>\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#232323\" condition=\"overlay && bg.type !== 'color'\">\n        <input type=\"range\" inline title=\"Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.6\" condition=\"overlay && bg.type !== 'color'\">\n    <!-- End block parameters -->\n    </mbr-parameters>\n\n    <div class=\"mbr-overlay\" mbr-if=\"overlay && bg.type!== 'color'\" mbr-style=\"{'opacity': overlayOpacity, 'background-color': overlayColor}\">\n    </div>\n\n    <div class=\"container\">\n        <div class=\"row justify-content-md-center\">\n            <div class=\"col-md-10 align-center\">\n                <h1 class=\"mbr-section-title mbr-bold pb-3 mbr-fonts-style\" mbr-theme-style=\"display-5\" mbr-if=\"showTitle\">Halls of the Deep - PCVR and Quest 3 and 3s</h1>\n                <h3 class=\"mbr-section-subtitle mbr-light pb-3 mbr-fonts-style\" mbr-theme-style=\"display-2\" mbr-if=\"showSubTitle\">\n                    Beasdddaddutiful mobile websites\n                </h3>\n                <p class=\"mbr-text pb-3 mbr-fonts-style\" mbr-theme-style=\"display-7\" mbr-if=\"showText\" data-app-selector=\".mbr-text, .mbr-section-btn\">Halls of the Deep is an atmospheric exploration experience where you descend into surreal forgotten ruins, mysterious caverns, and the dark pressure of the deep. Collect pieces, coins, explore and destroy the enemies.<br>\n<br><b>- Wishlist on Steam <a href=\"https://store.steampowered.com/app/4847090/Halls_of_the_Deep/\" target=\"_blank\">HERE</a><br></b><br><b>- Wishlist on Quest Store <a href=\"https://www.meta.com/en-gb/experiences/halls-of-the-deep/1493197523880327/\" target=\"_blank\">HERE</a></b><br></p>\n                <div mbr-buttons mbr-theme-style=\"display-4\" class=\"mbr-section-btn\" mbr-if=\"showButtons\" data-toolbar=\"-mbrBtnMove\"><a class=\"btn btn-md btn-black-outline\" href=\"https://mobiri.se\" data-app-placeholder=\"Type Text\">LEARN MORE</a>\n                </div>\n            </div>\n        </div>\n    </div>\n\n</section>",
+          "_anchor": "header16-15z",
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
-          "_cid": "vDqBm8SFMq",
+          "_cid": "vEK9yR574p",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "header16-15i"
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background": "@bgColor",
+            "& when (@fullWidth = false)": {
+              "padding-top": "(@paddingTop * 15px)",
+              "padding-bottom": "(@paddingBottom * 15px)"
+            },
+            "& when (@gradientBg)": {
+              "background": "linear-gradient(0deg, @bgColor, @color2)"
+            },
+            ".video-block": {
+              "margin": "auto",
+              "& when (@fullWidth)": {
+                "width": "100% !important"
+              }
+            },
+            "@media (max-width: 768px)": {
+              ".video-block": {
+                "width": "100% !important"
+              }
+            }
+          },
+          "_name": "video3",
+          "_customHTML": "<section group=\"Images &amp; Videos\">\n\n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n\n    <input type=\"range\" inline=\"\" title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" value=\"0\" step=\"1\" condition=\"fullWidth==false\">\n    <input type=\"range\" inline=\"\" title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" value=\"1\" step=\"1\" condition=\"fullWidth==false\">\n    <input type=\"range\" inline=\"\" title=\"Width\" name=\"videoSize\" min=\"20\" max=\"100\" value=\"100\" step=\"1\" condition=\"fullWidth==false\">\n\n    <input type=\"color\" title=\"Background Color\" name=\"bgColor\" value=\"#1b1e23\" condition=\"fullWidth==false\">\n    <input type=\"checkbox\" title=\"Gradient\" name=\"gradientBg\" condition=\"fullWidth==false\">\n    <input type=\"color\" title=\"Color 2\" name=\"color2\" value=\"#efefef\" condition=\"gradientBg\">\n    <!-- End block parameters -->\n    </mbr-parameters>\n    \n    <figure class=\"mbr-figure align-center\" mbr-class=\"{'container':fullWidth==false}\">\n        <div class=\"video-block\" mbr-style=\"{'width':videoSize+'%'}\">\n            <div mbr-video=\"\">\n                <iframe src=\"https://youtu.be/bZNutveC71E?loop=0&amp;autoplay=0\"></iframe>\n            </div>\n        </div>\n    </figure>\n</section>",
+          "_anchor": "video3-160",
+          "_isUserblock": true,
+          "_sourceTheme": "mobirise4",
+          "_cid": "vEK9AOCY4Q",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
+        },
+        {
+          "alias": false,
+          "_styles": {
+            "background": "@bgColor",
+            "& when (@fullWidth = false)": {
+              "padding-top": "(@paddingTop * 15px)",
+              "padding-bottom": "(@paddingBottom * 15px)"
+            },
+            "& when (@gradientBg)": {
+              "background": "linear-gradient(0deg, @bgColor, @color2)"
+            },
+            ".video-block": {
+              "margin": "auto",
+              "& when (@fullWidth)": {
+                "width": "100% !important"
+              }
+            },
+            "@media (max-width: 768px)": {
+              ".video-block": {
+                "width": "100% !important"
+              }
+            }
+          },
+          "_name": "video3",
+          "_customHTML": "<section group=\"Images &amp; Videos\">\n\n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n    <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n\n    <input type=\"range\" inline=\"\" title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" value=\"0\" step=\"1\" condition=\"fullWidth==false\">\n    <input type=\"range\" inline=\"\" title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" value=\"1\" step=\"1\" condition=\"fullWidth==false\">\n    <input type=\"range\" inline=\"\" title=\"Width\" name=\"videoSize\" min=\"20\" max=\"100\" value=\"100\" step=\"1\" condition=\"fullWidth==false\">\n\n    <input type=\"color\" title=\"Background Color\" name=\"bgColor\" value=\"#1b1e23\" condition=\"fullWidth==false\">\n    <input type=\"checkbox\" title=\"Gradient\" name=\"gradientBg\" condition=\"fullWidth==false\">\n    <input type=\"color\" title=\"Color 2\" name=\"color2\" value=\"#efefef\" condition=\"gradientBg\">\n    <!-- End block parameters -->\n    </mbr-parameters>\n    \n    <figure class=\"mbr-figure align-center\" mbr-class=\"{'container':fullWidth==false}\">\n        <div class=\"video-block\" mbr-style=\"{'width':videoSize+'%'}\">\n            <div mbr-video=\"\">\n                <iframe src=\"https://www.youtube.com/watch?v=SYQwoI-P1JA&amp;loop=0&amp;autoplay=0\"></iframe>\n            </div>\n        </div>\n    </figure>\n</section>",
+          "_anchor": "video3-161",
+          "_isUserblock": true,
+          "_sourceTheme": "mobirise4",
+          "_cid": "vEK9Bklu1r",
+          "_protectedParams": [],
+          "_global": false,
+          "_once": false,
+          "_params": {}
         },
         {
           "alias": false,
@@ -1581,24 +1650,174 @@
             "padding-top": "(@paddingTop * 15px)",
             "padding-bottom": "(@paddingBottom * 15px)",
             "background-color": "@bgColor",
-            ".mbr-text, blockquote": {
-              "color": "#767676"
+            "overflow": "hidden",
+            "box-sizing": "border-box",
+            ".mbr-slider .carousel-control": {
+              "background": "#1b1b1b"
             },
-            ".mbr-text": {
-              "color": "#c1c1c1",
-              "text-align": "left"
+            ".mbr-slider .carousel-control-prev": {
+              "left": "0",
+              "margin-left": "2.5rem"
+            },
+            ".mbr-slider .carousel-control-next": {
+              "right": "0",
+              "margin-right": "2.5rem"
+            },
+            ".mbr-slider .modal-body .close": {
+              "background": "#1b1b1b"
+            },
+            ".row > .row": {
+              "display": "block"
+            },
+            ".mbr-gallery-item": {
+              "width": "100%"
+            },
+            ".mbr-gallery-item > div::before": {
+              "content": "''",
+              "position": "absolute",
+              "left": "0",
+              "top": "0",
+              "width": "100%",
+              "height": "100%",
+              "background": "@overlayColor",
+              "opacity": "0",
+              "-webkit-transition": "0.2s opacity ease-in-out",
+              "transition": "0.2s opacity ease-in-out",
+              "& when (@gradOverlay)": {
+                "background": "linear-gradient(to left, @overlayColor, @overlayColor2) !important"
+              }
+            },
+            ".mbr-gallery-item > div": {
+              "position": "relative",
+              "&:hover": {
+                ".mbr-gallery-title::before": {
+                  "background": "transparent !important"
+                },
+                "&:before": {
+                  "opacity": "@overlayOpacity !important"
+                }
+              }
+            },
+            ".mbr-gallery-title": {
+              "font-size": ".9em",
+              "position": "absolute",
+              "display": "block",
+              "width": "100%",
+              "bottom": "0",
+              "padding": "1rem",
+              "color": "#fff",
+              "z-index": "2",
+              "&:before": {
+                "content": "\" \"",
+                "width": "100%",
+                "height": "100%",
+                "top": "0",
+                "left": "0",
+                "z-index": "-1",
+                "position": "absolute",
+                "background": "@overlayColor !important",
+                "opacity": "@overlayOpacity",
+                "-webkit-transition": "0.2s background ease-in-out",
+                "transition": "0.2s background ease-in-out",
+                "& when (@gradOverlay)": {
+                  "background": "linear-gradient(to left, @overlayColor, @overlayColor2) !important"
+                }
+              }
             }
           },
-          "_name": "content1",
-          "_customHTML": "<section class=\"mbr-section article content1\">\n    \n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"range\" inline title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"8\" step=\"1\" value=\"1\">\n        <input type=\"range\" inline title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"8\" step=\"1\" value=\"3\">\n        <input type=\"range\" inline title=\"Width Content\" name=\"widthContent\" min=\"1\" max=\"4\" step=\"1\" value=\"4\">\n        <input type=\"color\" title=\"Background Color\" name=\"bgColor\" value=\"#1b1e23\">\n    <!-- End block parameters -->\n    </mbr-parameters> \n\n    <div class=\"container\">\n        <div class=\"media-container-row\">\n            <div class=\"mbr-text col-12 mbr-fonts-style\" mbr-theme-style=\"display-7\" data-app-selector=\".mbr-text\" data-multiline mbr-article mbr-class=\"{'col-md-6': widthContent == 1, 'col-md-8': widthContent == 2, 'col-md-10': widthContent == 3, 'col-md-12': widthContent == 4}\"></div>\n        </div>\n    </div>\n</section>",
+          "_name": "gallery4",
+          "_customHTML": "<section class=\"mbr-gallery mbr-slider-carousel\" group=\"Sliders &amp; Gallery\" plugins=\"Masonry,BootstrapCarouselSwipe,Gallery,VimeoPlayer,SliderVideo\">\n\n    <mbr-parameters>\n    <!-- Block parameters controls (Blue \"Gear\" panel) -->\n        <input type=\"checkbox\" title=\"Full Width\" name=\"fullWidth\">\n        <input type=\"range\" title=\"Top\" name=\"paddingTop\" min=\"0\" max=\"9\" step=\"1\" value=\"1\" inline=\"\">\n        <input type=\"range\" title=\"Bottom\" name=\"paddingBottom\" min=\"0\" max=\"9\" step=\"1\" value=\"0\" inline=\"\">\n        <input type=\"color\" title=\"Overlay Color\" name=\"overlayColor\" value=\"#554346\">\n        <input type=\"checkbox\" title=\"Gradient Overlay\" name=\"gradOverlay\" checked=\"\">\n        <input type=\"color\" title=\"Overlay Color 2\" name=\"overlayColor2\" value=\"#45505b\" condition=\"gradOverlay\">\n        <input type=\"range\" title=\"Overlay Opacity\" name=\"overlayOpacity\" min=\"0\" max=\"1\" step=\"0.1\" value=\"0.7\" inline=\"\">\n        <input type=\"color\" title=\"Background Color\" name=\"bgColor\" value=\"#1b1e23\">\n        \n        <header>Gallery</header>\n        <input type=\"gallery\" subtype=\"flex\" title=\"Gallery\" name=\"gallery\">\n    <!-- End block parameters -->\n    </mbr-parameters>\n\n    <div mbr-class=\"{'container': !fullWidth}\">\n        <div mbr-gallery=\"gallery\" mbr-gallery-spacing=\"1\" mbr-gallery-count=\"4\" mbr-gallery-first-count=\"3\" mbr-gallery-second-count=\"3\" mbr-gallery-third-count=\"1\" mbr-gallery-fourth-count=\"1\"></div>\n    </div>\n\n</section>",
+          "_anchor": "gallery4-162",
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
-          "_cid": "vDqBm9fTZ8",
-          "_protectedParams": [],
+          "_cid": "vEK9BWorPP",
+          "_protectedParams": [
+            "gallery"
+          ],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15j"
+          "_params": {
+            "gallery": [
+              {
+                "tags": "Awesome",
+                "videoPreview": "file:///D:/Documents/Accounts/Mobirise_3DRD/assets/images/mobirise2025824_617462025-8-3_9-52-8.jpg",
+                "playVideo": false,
+                "videoUrl": "https://youtu.be/RmmcMmqw-fE?si=rt1Zyuj03ZjGqs_A",
+                "image": "@PROJECT_PATH@/assets/images/0-2000x1125.jpg",
+                "thumb": "@PROJECT_PATH@/assets/images/0-2000x1125-800x450.jpg",
+                "alt": "",
+                "title": "",
+                "customStyle1": "display-7",
+                "caption": "Paris Airshow 2023",
+                "active": false
+              },
+              {
+                "tags": "Awesome",
+                "videoPreview": "file:///D:/Documents/Accounts/Mobirise_3DRD/assets/images/mobirise2025824_617462025-8-3_9-52-8.jpg",
+                "playVideo": false,
+                "videoUrl": "https://youtu.be/RmmcMmqw-fE?si=rt1Zyuj03ZjGqs_A",
+                "image": "@PROJECT_PATH@/assets/images/1a-1920x1080.jpg",
+                "thumb": "@PROJECT_PATH@/assets/images/1a-1920x1080-800x450.jpg",
+                "alt": "",
+                "title": "",
+                "customStyle1": "display-7",
+                "caption": "Paris Airshow 2023",
+                "active": false
+              },
+              {
+                "tags": "Awesome",
+                "videoPreview": "file:///D:/Documents/Accounts/Mobirise_3DRD/assets/images/mobirise2025824_617462025-8-3_9-52-8.jpg",
+                "playVideo": false,
+                "videoUrl": "https://youtu.be/RmmcMmqw-fE?si=rt1Zyuj03ZjGqs_A",
+                "image": "@PROJECT_PATH@/assets/images/2-7-1920x1080.jpg",
+                "thumb": "@PROJECT_PATH@/assets/images/2-7-1920x1080-800x450.jpg",
+                "alt": "",
+                "title": "",
+                "customStyle1": "display-7",
+                "caption": "Paris Airshow 2023",
+                "active": false
+              },
+              {
+                "tags": "Awesome",
+                "videoPreview": "file:///D:/Documents/Accounts/Mobirise_3DRD/assets/images/mobirise2025824_617462025-8-3_9-52-8.jpg",
+                "playVideo": false,
+                "videoUrl": "https://youtu.be/RmmcMmqw-fE?si=rt1Zyuj03ZjGqs_A",
+                "image": "@PROJECT_PATH@/assets/images/3-4-1920x1080.jpg",
+                "thumb": "@PROJECT_PATH@/assets/images/3-4-1920x1080-800x450.jpg",
+                "alt": "",
+                "title": "",
+                "customStyle1": "display-7",
+                "caption": "Paris Airshow 2023",
+                "active": false
+              },
+              {
+                "tags": "Awesome",
+                "videoPreview": "file:///D:/Documents/Accounts/Mobirise_3DRD/assets/images/mobirise2025824_617462025-8-3_9-52-8.jpg",
+                "playVideo": false,
+                "videoUrl": "https://youtu.be/RmmcMmqw-fE?si=rt1Zyuj03ZjGqs_A",
+                "image": "@PROJECT_PATH@/assets/images/4-1-1920x1080.jpg",
+                "thumb": "@PROJECT_PATH@/assets/images/4-1-1920x1080-800x450.jpg",
+                "alt": "",
+                "title": "",
+                "customStyle1": "display-7",
+                "caption": "Paris Airshow 2023",
+                "active": false
+              },
+              {
+                "tags": "Awesome",
+                "videoPreview": "file:///D:/Documents/Accounts/Mobirise_3DRD/assets/images/mobirise2025824_617462025-8-3_9-52-8.jpg",
+                "playVideo": false,
+                "videoUrl": "https://youtu.be/RmmcMmqw-fE?si=rt1Zyuj03ZjGqs_A",
+                "image": "@PROJECT_PATH@/assets/images/5-2000x1125.jpg",
+                "thumb": "@PROJECT_PATH@/assets/images/5-2000x1125-800x450.jpg",
+                "alt": "",
+                "title": "",
+                "customStyle1": "display-7",
+                "caption": "Paris Airshow 2023",
+                "active": true
+              }
+            ]
+          }
         },
         {
           "alias": false,
@@ -1619,11 +1838,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBm9tEG2",
+          "_anchor": "content1-15k",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15k"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1644,11 +1863,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBm9KgFB",
+          "_anchor": "content1-15l",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15l"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1669,11 +1888,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBm9Xj2q",
+          "_anchor": "content1-15m",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15m"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1694,11 +1913,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmabxeT",
+          "_anchor": "content1-15n",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15n"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1719,11 +1938,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmasXmm",
+          "_anchor": "content1-15o",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15o"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1744,11 +1963,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmaHug4",
+          "_anchor": "content1-15p",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15p"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1769,11 +1988,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmaYJl3",
+          "_anchor": "content1-15q",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15q"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1794,11 +2013,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmbbktl",
+          "_anchor": "content1-15r",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15r"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1819,11 +2038,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmbplbS",
+          "_anchor": "content1-15s",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15s"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1844,11 +2063,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmbCI8F",
+          "_anchor": "content1-15t",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15t"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1869,11 +2088,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmbQjvK",
+          "_anchor": "content1-15u",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15u"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1894,11 +2113,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmc4QP3",
+          "_anchor": "content1-15v",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15v"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1919,11 +2138,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmcjdcq",
+          "_anchor": "content1-15w",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15w"
+          "_params": {}
         },
         {
           "alias": false,
@@ -1944,11 +2163,11 @@
           "_isUserblock": true,
           "_sourceTheme": "mobirise4",
           "_cid": "vDqBmcyVuA",
+          "_anchor": "content1-15x",
           "_protectedParams": [],
           "_global": false,
           "_once": false,
-          "_params": {},
-          "_anchor": "content1-15x"
+          "_params": {}
         }
       ]
     }
